@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Si Sang</title>
+</head>
+<body>
+   
+    <h1>Example: Student Timetable</h1> 
+    <div align="center">
+        <b>Student Timetable - Semester 1</b>
+    </div>
+    <table border="1" bgcolor="#E8E8E8" cellpadding="10" cellspacing="2" width="100%" >
+        <thead>
+            <tr style="text-align: center;">
+            </tr>
+            <tr align="center">
+                <th>Period</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td align="center" bgcolor="white">Period 1</td>
+                <td bgcolor="white">Math</td>
+                <td align="center" rowspan="2" bgcolor="white">Programming</td>
+                <td bgcolor="white">English</td>
+                <td bgcolor="white">Web Design</td>
+                <td bgcolor="white">Math</td>
+            </tr>
+            <tr>
+                <td align="center" bgcolor="white">Period 2 </td>
+                <td bgcolor="white">History</td>
+                <td bgcolor="white">Science</td>
+                <td bgcolor="white">English</td>
+                <td bgcolor="white">PE</td>
+            </tr>
+            <tr bgcolor="#E8E8E8" align="center">
+                <td colspan="6"><b>Lunch Break</b></td>
+            </tr>
+            <tr>
+                <td align="center" bgcolor="white">Period 3</td>
+                <td align="center" colspan="2" bgcolor="white">Project Work</td>
+                <td bgcolor="white">Math</td>
+                <td bgcolor="white">Programming</td>
+                <td bgcolor="white">Free</td>
+            </tr>
+            <tr>
+                <td align="center" bgcolor="white">Period 4</td>
+                <td bgcolor="white">English</td>
+                <td bgcolor="white">History</td>
+                <td rowspan="2" bgcolor="white">Science Lab</td>
+                <td bgcolor="white">Web Design</td>
+                <td bgcolor="white">Math</td>
+            </tr>
+             <tr>
+                <td align="center" bgcolor="white">Period 5</td>
+                <td bgcolor="white">PE</td>
+                <td bgcolor="white">Math</td>
+                <td bgcolor="white">English</td>
+                <td bgcolor="white">Programming</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6" align="center">Note: This timetable is subject to change.</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
+<!--table: toan bộ bảng
+<tr>: mot dong trong bảng(ngang)
+<td>: 1 ô trong bảng
+<th>: ô tiêu đề
+rowspan="2" = ô chiếm 2 dòng
+colspan="2" = ô chiếm 2 dòng ngang-->
